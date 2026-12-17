@@ -7,4 +7,4 @@ for i in range(1, 101):
         temp //=10
 
     if digit_sum % 3 == 0:
-        print(i, end =" ")
+        print(i, end =",")
