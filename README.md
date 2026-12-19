@@ -613,6 +613,3 @@ Reference answer repositories by the creator: `logic-building-codeN-C`, `logic-b
 ---
 
 ⭐ If this repo helps you, give it a star and keep solving!
-
-
-Aniket shrivastava
